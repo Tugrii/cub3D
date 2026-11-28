@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 00:07:29 by alkoc             #+#    #+#             */
-/*   Updated: 2026/11/28 02:18:30 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/28 22:33:07 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ static void free_map_arr(t_map_all_infos *info)
 
 	i = 0;
 	traversal = info->map_cont;
-	if (!traversal)
+	if (!traversal || info->arr_saved == 'n')
 		return ;
 	while (traversal)
 	{
