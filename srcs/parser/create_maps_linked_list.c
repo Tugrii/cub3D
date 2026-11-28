@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/02 11:26:21 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/26 21:49:52 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/28 22:44:08 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,9 +42,7 @@ t_map_cont_list	*set_new_map_node(char *line_content)
 	new_node = malloc(sizeof(t_map_cont_list));
 	if (!new_node)
 		return (NULL);
-	new_node->line_content = ft_strdup(line_content);
-	if (!(new_node->line_content))
-		return (NULL);
+	new_node->line_content = line_content;
 	new_node->line_len = ft_strlen(new_node->line_content);
 	make_line_format_suitable(new_node->line_content, &(new_node->line_len));
 	new_node->next = NULL;
@@ -61,7 +59,7 @@ int	does_have_extra_line(int fd)
 	{
 		temp = skip_white_spaces_return_lead(line_content);
 		if (temp[0] != '\0')
-			return (1);
+			return (free(line_content), 1);
 		free(line_content);
 		line_content = get_next_line(fd);
 	}
