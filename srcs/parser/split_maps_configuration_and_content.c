@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/03 13:50:52 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/28 02:15:56 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/28 23:16:17 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,9 +58,11 @@ int	split_maps_configuration_and_content(int fd, t_map_all_infos *map_infos)
 			if (!line_content)
 				break ;
 		}
-		validty_flag = does_have_all_conf(&(map_infos->map_conf));
-		validty_flag = create_maps_linked_list(line_content, fd, map_infos);
-		if (!validty_flag)
+		if (!does_have_all_conf(&(map_infos->map_conf)))
+			validty_flag--;
+		if (!create_maps_linked_list(line_content, fd, map_infos))
+			validty_flag--;
+		if (validty_flag <= 0)
 			return (0);
 	}
 	else
