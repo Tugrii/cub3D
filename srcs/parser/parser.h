@@ -6,17 +6,26 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/02 12:06:59 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/28 22:31:29 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/30 03:20:22 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef	PARSER_H
 # define PARSER_H
 
+typedef struct s_player_cord_info
+{
+	double	x;
+	double	y;
+	double	dirx;
+	double	diry;
+}t_player_cord_info;
+
 typedef struct s_map_cont_list
 {
 	char	*line_content;
 	int		line_len;
+	int		line_num;
 	struct	s_map_cont_list *next;
 }t_map_cont_list;
 
@@ -36,6 +45,7 @@ typedef struct	s_map_all_infos
 {
 	t_map_conf_info		map_conf;
 	t_map_cont_list		*map_cont;
+	t_player_cord_info	player;
 	char				**map_cont_arr;
 	char				arr_saved;
 }t_map_all_infos;

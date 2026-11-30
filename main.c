@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/02 09:55:20 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/27 01:31:32 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/30 03:23:39 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,10 @@ TODO
 Tugra:
 1. Configuration okumasinda bos satir ve dosya sonunu ele almak +
 2. RGB hatasini ust akis tarafina iletmek. +
-3. Haritayi double array'e donusturmeyi tamamlayip akisa baglamak.
-4. Oyuncunun baslangic konumunu ve bakis yonunu kaydetmek.
+3. Haritayi double array'e donusturmeyi tamamlayip akisa baglamak.+
+4. Oyuncunun baslangic konumunu ve bakis yonunu kaydetmek. +
 5. Basarili ve hatali cikislarda hata mesajlarini, close(fd) ve
-   temizleme cagrilarini duzenlemek.
+   temizleme cagrilarini duzenlemek.+
 
 Alper:
 1. Dort texture yolu ve C/F renklerinin atanmis oldugunu kontrol

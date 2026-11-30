@@ -6,7 +6,7 @@
 #   By: <tgeler@stundent.42.istanbul.com.tr>         +#+  +:+       +#+        #
 #                                                  +#+#+#+#+#+   +#+           #
 #   Created: 2026/09/01 09:08:14 by tgeler              #+#    #+#             #
-#   Updated: 2026/11/24 23:44:55 by tgeler             ###   ########.fr       #
+#   Updated: 2026/11/30 03:19:13 by tgeler             ###   ########.fr       #
 #                                                                              #
 # **************************************************************************** #
 
@@ -44,7 +44,8 @@ SRCS = main.c\
 		srcs/parser/read_colors.c\
 		srcs/parser/save_conf.c\
 		srcs/parser/save_conf_utils.c\
-		srcs/parser/split_maps_configuration_and_content.c
+		srcs/parser/split_maps_configuration_and_content.c\
+		srcs/parser/save_player_info_at_start.c
 
 OBJS = $(SRCS:.c=.o)
 

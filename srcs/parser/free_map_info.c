@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 00:07:29 by alkoc             #+#    #+#             */
-/*   Updated: 2026/11/28 22:33:07 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/30 02:24:12 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,6 +59,7 @@ void	free_map_info(t_map_all_infos *info)
 	init_map_info(info);
 }
 
+//bunu hic kullanmadim alper. belki bunu silebiliriz. ileride de kullanmazsak.
 void	free_partial_map_info(t_map_all_infos *info, int saved_rows)
 {
 	int	i;

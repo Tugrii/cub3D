@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/02 13:52:54 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/27 01:37:22 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/30 02:34:51 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
  int	err_msg_int(char msg_no, char *msg_content);
  int	err_msg_int_2(char msg_no);
  void	free_map_info(t_map_all_infos *info);
+ void	save_player_info_at_start(t_map_all_infos *map_info);
 
 	typedef struct	s_traversal_map
 	{
@@ -34,5 +35,6 @@
 	int		check_map_has_only_one_raydir(t_map_cont_list *map, char *raydirs);
 	int		split_maps_configuration_and_content(int fd, t_map_all_infos *map_infos);
 	void	init_map_info(t_map_all_infos *info);
+	void	convert_mapcont_list_to_array(t_map_all_infos	*map_info);
 
 #endif

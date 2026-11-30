@@ -6,7 +6,7 @@
 /*   By: <tgeler@stundent.42.istanbul.com.tr>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/03 15:27:59 by tgeler            #+#    #+#             */
-/*   Updated: 2026/11/28 02:04:38 by tgeler           ###   ########.fr       */
+/*   Updated: 2026/11/30 01:45:40 by tgeler           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ int	save_it(int identifier_no, char *raw_file_name, t_map_conf_info *map_conf)
 	else if (identifier_no == 4 || identifier_no == 5)
 	{
 		if (!read_colors(identifier_no, file_name, map_conf))
-			return (err_msg_int('3', NULL));
+			return (free(file_name), err_msg_int('3', NULL));
 		free(file_name);
 	}
 	return (1);
@@ -92,7 +92,7 @@ char *is_identifier_return_file_s_name(char *content, char **identifiers, int *i
 
 	i = 0;
 	char_count_till_other_whitespace = 0;
-	while (!is_white_space(content[i]) && content[0] != '\0')
+	while (content[i] != '\0' && !is_white_space(content[i]))
 	{
 		char_count_till_other_whitespace++;
 		i++;
