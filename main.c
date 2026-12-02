@@ -33,6 +33,11 @@ Tugra:
 4. Oyuncunun baslangic konumunu ve bakis yonunu kaydetmek. +
 5. Basarili ve hatali cikislarda hata mesajlarini, close(fd) ve
    temizleme cagrilarini duzenlemek.+
+6. Gecerli harita okunduktan sonra MLX'i baslatip pencereyi acmak.
+7. Pencere boyutunda bir MLX image olusturup tavan ve yer renklerini
+   cizen yardimciyi cagirmak ve goruntuyu pencereye basmak.
+8. ESC ve pencerenin kapatma tusunu ayni cikis fonksiyonuna baglamak;
+   cikista image, pencere, MLX ve map kaynaklarini serbest birakmak.
 
 Alper:
 1. Dort texture yolu ve C/F renklerinin atanmis oldugunu kontrol
@@ -41,6 +46,12 @@ Alper:
    olusturulmusken de guvenli temizleme yapacak sekilde duzenlemek. +
 3. Bos dosya, eksik ayar, yalnizca ayar iceren dosya ve gecersiz
    harita karakteri icin test dosyalari eklemek. +
+4. Image sinirlarini kontrol edip verilen x, y konumuna piksel yazan
+   yardimciyi hazirlamak; satir uzunlugunu ve piksel boyutunu kullanmak.
+5. C ve F renklerini RGB'den 0x00RRGGBB'ye cevirip image'in ust
+   yarisini tavan, alt yarisini yer rengiyle doldurmak.
+6. Oyuncunun yonu ve gorus acisindan kamera duzlemini hesaplamak;
+   verilen ekran sutunu icin isinin yonunu bulan yardimciyi yazmak.
 
 Yardimci fonksiyonlarin program akisina baglanmasi Tugra'da.
 */
