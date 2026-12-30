@@ -27,6 +27,10 @@ MLX = $(MLX_DIR)/libmlx.a
 MLX_FLAGS = -L$(MLX_DIR) -lmlx -lXext -lX11 -lm -lz
 
 SRCS = main.c\
+		srcs/run_map/run_map.c\
+		srcs/run_map/move_player.c\
+		srcs/run_map/cast_ray.c\
+		srcs/run_map/draw_view.c\
 		srcs/check_map/check_config.c\
 		srcs/check_map/check_file_extension.c\
 		srcs/check_map/check_map_contain_valid_char.c\
